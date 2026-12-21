@@ -23,8 +23,8 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 �
 
 ## 📁 Selected Projects
 
-### 1. Aek Service — Auto Air & Electrical Analytics *(PDPA Demo, 2026)*
-* *(รอใส่ลิงก์เมื่อสร้าง Repo)*
+### 1. [Aek Service — Auto Air & Electrical Analytics](https://github.com/rachata-thk/aek-service-analytics) *(PDPA Demo, 2026)*
+
 * Replaced paper logs with an **Excel/SQLite database** to track timestamps, vehicle specs, and mileage deltas for accurate warranty dispute resolution.
 * Analyzed simulated data across **Peak/Off-Peak demand, profitability, warranty claims, bad debt risks, repeat customer segments**, and **customer navigation factors**.
 
